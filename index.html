@@ -48,6 +48,84 @@
     />
     <meta name="twitter:image" content="https://www.syvora.in/syvora_logo.png" />
     <link rel="icon" type="image/png" href="/src/assets/syvora_white_favicon.png" />
+
+    <!-- Structured Data (JSON-LD) for SEO, AEO & GEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.syvora.in/#organization",
+            "name": "SYVORA",
+            "url": "https://www.syvora.in/",
+            "logo": "https://www.syvora.in/syvora_logo.png",
+            "description": "Syvora is an Indian fashion-tech platform offering AI body-quiz size recommendations, weekly 5-piece capsule wardrobes, event-based style planning, and collaborative Shop Together rooms.",
+            "email": "support@syvora.in",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Firozabad",
+              "addressRegion": "Uttar Pradesh",
+              "postalCode": "283203",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "SYVORA",
+            "operatingSystem": "Android, Web",
+            "applicationCategory": "ShoppingApplication",
+            "url": "https://www.syvora.in/",
+            "publisher": {
+              "@id": "https://www.syvora.in/#organization"
+            },
+            "description": "India's smart fashion-tech app that eliminates online size and style uncertainty using personalized body profiling, weekly capsule wardrobes, event outfit planning, and real-time Shop Together rooms.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Syvora?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Syvora (syvora.in) is an Indian fashion-tech platform and mobile app that eliminates online size and style uncertainty through AI body-quiz size recommendations, weekly 5-piece capsule wardrobes, event outfit planning, and real-time Shop Together rooms."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Syvora help me find the right clothing size?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Syvora uses a quick Style and Body Profiling quiz based on your body type and preferred fit (slim, regular, or relaxed) to recommend accurate sizes and reduce online shopping returns."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are Shop Together Rooms on Syvora?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Shop Together Rooms are real-time collaborative shopping boards where you can invite friends, share outfit recommendations, react together, and split checkout seamlessly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Syvora's Event Planner work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Syvora's Event Planner tracks your upcoming occasions on a smart calendar and curates vibe-tagged outfit recommendations tailored to each event."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
