@@ -46,7 +46,7 @@ function SizeDemo() {
   const Group = ({ items, value, set }) => (
     <div className="chips">
       {items.map((x) => (
-        <button key={x} className={`chip ${value === x ? "on" : ""}`} aria-pressed={value === x} onClick={() => set(x)}>{x}</button>
+        <button key={x} type="button" className={`chip ${value === x ? "on" : ""}`} aria-pressed={value === x} onClick={() => set(x)}>{x}</button>
       ))}
     </div>
   );
@@ -163,6 +163,66 @@ const EXTRAS = [
   ["Saved addresses", "Keep several addresses and pick a default so checkout takes seconds."],
 ];
 
+const FAQS = [
+  {
+    q: "What is Syvora?",
+    a: "Syvora is a fashion marketplace for Indian shoppers bringing online clothing brands and local boutiques together in one store, with size recommendations, style and budget quizzes, 5-piece capsule wardrobes, 10-day event reminders, and Shop Together rooms.",
+  },
+  {
+    q: "How does Syvora recommend my size?",
+    a: "Syvora estimates your measurements from details like height, weight, body type, and preferred fit (slim, regular, or relaxed), compares them against each product's size chart, and accounts for brand-specific fit differences.",
+  },
+  {
+    q: "How do Shop Together rooms work?",
+    a: "Open a shopping room, add products, and share the link so friends and family can view the same items and leave comments together in real time instead of sharing screenshots.",
+  },
+  {
+    q: "How does the event outfit planner work?",
+    a: "Add weddings, parties, or dinners with vibes like Ethnic, Indo-Western, Formal, Casual, Party Wear, or Streetwear, and get a reminder 10 days ahead so you have time to order.",
+  },
+  {
+    q: "How do cancellations, size exchanges, and refunds work?",
+    a: "Orders can be canceled within 12 hours of placement or before dispatch. Size, fit, or style exchanges are available within 7 days of delivery subject to availability (refunds are not issued for size or fit preference changes). Refunds apply to verified damaged, defective, or tampered items reported within 7 days with proof—taking 3–5 business days for prepaid orders and 5–7 business days for COD orders post warehouse QC. Innerwear, bodysuits, lingerie, socks, and altered apparel are non-returnable and non-exchangeable.",
+  },
+  {
+    q: "What payment methods are supported?",
+    a: "You can pay online through Razorpay or choose cash on delivery with a small advance on your first order. GST and delivery charges are shown before you pay.",
+  },
+  {
+    q: "How do restock alerts and order tracking work?",
+    a: "Tap “Notify me” on sold-out items to get an app notification and email when back in stock, and track your parcel from confirmed to delivered with courier details.",
+  },
+  {
+    q: "How is my personal data protected?",
+    a: "Syvora follows India's Digital Personal Data Protection Act, 2023, uses consent-based sign-up and encrypted passwords, honors account data deletion requests, and automatically clears activity logs and personal details on completed orders after 180 days.",
+  },
+];
+
+function FaqList() {
+  const [open, setOpen] = useState(0);
+  return (
+    <div className="faq-list">
+      {FAQS.map(({ q, a }, i) => {
+        const isOpen = open === i;
+        return (
+          <div className="faq-item" key={q}>
+            <button
+              type="button"
+              className="faq-q"
+              aria-expanded={isOpen}
+              onClick={() => setOpen(isOpen ? -1 : i)}
+            >
+              <span>{q}</span>
+              <span aria-hidden="true">{isOpen ? "−" : "+"}</span>
+            </button>
+            {isOpen && <p className="faq-a">{a}</p>}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 /* ---------- page ---------- */
 export default function Home() {
   const [scrolled, setScrolled] = useState(false);
@@ -176,8 +236,6 @@ export default function Home() {
   return (
     <div className="sy">
       <style>{css}</style>
-
-      
 
       <main>
         <section className="hero">
@@ -232,14 +290,19 @@ export default function Home() {
               automatically after 180 days.
             </p>
             <p className="privacy-links">
-  <Link to="/privacy-policy">Read the privacy policy</Link>
-  <Link to="/terms-conditions">Read the terms of service</Link>
-</p>
+              <Link to="/privacy-policy">Read the privacy policy</Link>
+              <Link to="/terms-conditions">Read the terms of service</Link>
+            </p>
+          </Reveal>
+        </section>
+
+        <section id="faq" className="faq-sec">
+          <Reveal className="faq-in">
+            <h2>Frequently asked questions</h2>
+            <FaqList />
           </Reveal>
         </section>
       </main>
-
-      
     </div>
   );
 }
@@ -344,6 +407,14 @@ const css = `
 .foot nav{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}
 .foot nav a:hover{color:var(--paper)}
 .foot .copy{max-width:1180px;margin:36px auto 0;padding-top:20px;border-top:1px solid rgba(217,199,169,.2);font-size:.85rem}
+
+.faq-sec{background:var(--paper);border-top:1px solid var(--sand)}
+.faq-in{max-width:820px;margin:0 auto;padding:clamp(60px,8vw,104px) 24px}
+.faq-sec h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--deep);margin-bottom:28px}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:var(--beige);border:1px solid var(--sand);border-radius:16px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;background:transparent;border:0;font:inherit;font-size:1.02rem;font-weight:500;color:var(--deep);text-align:left;cursor:pointer}
+.faq-a{margin:0;padding:0 22px 18px;color:var(--brown);font-size:.98rem;line-height:1.6}
 
 @media(max-width:900px){
   .hero{grid-template-columns:1fr}.demo{margin:0}

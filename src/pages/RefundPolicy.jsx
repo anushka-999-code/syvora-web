@@ -134,7 +134,7 @@ export default function RefundPolicy() {
     <div className="max-w-4xl mx-auto px-4 py-10 font-sans text-slate-800 leading-relaxed">
       
       <h1 className="text-3xl font-bold text-slate-900 border-b pb-4 mb-2">Refund & Return Policy</h1>
-      <p className="text-xs text-slate-500 mb-8">Last Updated: October 2026</p>
+      <p className="text-xs text-slate-500 mb-8">Last Updated: November 2026</p>
 
       <div className="space-y-8 text-sm text-slate-700">
         
@@ -147,23 +147,32 @@ export default function RefundPolicy() {
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-slate-900 mb-2">2. 7-Day Easy Return & Size Exchange</h2>
+          <h2 className="text-lg font-semibold text-slate-900 mb-2">2. 7-Day Size & Fit Exchange</h2>
           <ul className="list-disc pl-5 space-y-1.5">
-            <li>Free size exchange or return is available within <strong>7 days</strong> of delivery.</li>
+            <li>Size, fit, or style exchanges are available within <strong>7 days</strong> of delivery.</li>
+            <li>Refunds are not issued for size or fit preference changes; those requests are processed as exchanges subject to size availability.</li>
             <li>Items must be unworn, unwashed, and intact with all original brand tags and packaging.</li>
           </ul>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-slate-900 mb-2">3. Non-Returnable Items</h2>
-          <p>Due to hygiene regulations, innerwear, bodysuits, lingerie, socks, and altered apparel are non-returnable.</p>
+          <h2 className="text-lg font-semibold text-slate-900 mb-2">3. Damaged or Defective Item Refunds</h2>
+          <ul className="list-disc pl-5 space-y-1.5">
+            <li>Refunds are strictly applicable to verified damaged, defective, or tampered items reported within <strong>7 days</strong> of delivery.</li>
+            <li>Clear photo/video proof or description is required at the time of request, followed by pickup and warehouse quality inspection.</li>
+          </ul>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold text-slate-900 mb-2">4. Refund Processing</h2>
+          <h2 className="text-lg font-semibold text-slate-900 mb-2">4. Non-Returnable & Non-Exchangeable Items</h2>
+          <p>Due to hygiene regulations, innerwear, bodysuits, lingerie, socks, and altered apparel are non-returnable and non-exchangeable.</p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-slate-900 mb-2">5. Refund Processing (Eligible Damaged Items)</h2>
           <ul className="list-disc pl-5 space-y-1.5">
-            <li><strong>Prepaid Orders:</strong> Refund credited to original source within 3–5 business days post warehouse QC.</li>
-            <li><strong>COD Orders:</strong> Refund credited via UPI payout link or Direct Bank Transfer within 5–7 business days.</li>
+            <li><strong>Prepaid Orders:</strong> Refund credited to original payment source within 3–5 business days post warehouse QC.</li>
+            <li><strong>COD Orders:</strong> Refund credited via UPI payout link or Direct Bank Transfer within 5–7 business days post verification and QC.</li>
           </ul>
         </section>
 
