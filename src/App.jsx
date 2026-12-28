@@ -190,6 +190,76 @@
 
 
 
+// import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+// import syvoraLogo from './assets/syvora_logo.png';
+
+// import Home from './pages/Home';
+// import About from './pages/About';
+// import ContactUs from './pages/ContactUs';
+// import PrivacyPolicy from './pages/PrivacyPolicy';
+// import TermsConditions from './pages/TermsConditions';
+// import RefundPolicy from './pages/RefundPolicy';
+// import ShippingPolicy from './pages/ShippingPolicy';
+// import AppFooter from './AppFooter';
+// import DeleteAccount from "./pages/DeleteAccount";
+
+// export default function App() {
+//   return (
+//     <Router>
+//       <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-stone-900 font-sans">
+//         {/* Navbar - Increased height to h-28 */}
+//         <nav className="bg-white border-b border-stone-200 sticky top-0 z-50 shadow-sm">
+//           <div className="max-w-7xl mx-auto px-6 h-28 flex items-center justify-between">
+            
+//             {/* Logo - Increased height to h-24 */}
+//             <Link to="/" className="flex items-center py-2">
+//               <img 
+//                 src={syvoraLogo} 
+//                 alt="SYVORA Logo" 
+//                 className="h-24 w-auto object-contain hover:opacity-95 transition-opacity" 
+//               />
+//             </Link>
+
+//             {/* Navigation Links */}
+//             <div className="space-x-8 text-sm font-semibold tracking-wide text-stone-700">
+//               <Link to="/" className="hover:text-black transition-colors">Home</Link>
+//               <Link to="/about" className="hover:text-black transition-colors">About</Link>
+//               <Link to="/contact-us" className="hover:text-black transition-colors">Contact</Link>
+//             </div>
+//           </div>
+//         </nav>
+
+//         {/* Dynamic Pages */}
+//         <main className="flex-grow">
+//           <Routes>
+//             <Route path="/" element={<Home />} />
+//             <Route path="/about" element={<About />} />
+//             <Route path="/contact-us" element={<ContactUs />} />
+//             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+//             <Route path="/terms-conditions" element={<TermsConditions />} />
+//             <Route path="/refund-policy" element={<RefundPolicy />} />
+//             <Route path="/shipping-policy" element={<ShippingPolicy />} />
+//           </Routes>
+//         </main>
+
+//         {/* Footer */}
+//         <AppFooter />
+//       </div>
+//     </Router>
+//   );
+// }
+
+
+
+
+
+
+
+
+
+
+
+
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import syvoraLogo from './assets/syvora_logo.png';
 
@@ -201,6 +271,7 @@ import TermsConditions from './pages/TermsConditions';
 import RefundPolicy from './pages/RefundPolicy';
 import ShippingPolicy from './pages/ShippingPolicy';
 import AppFooter from './AppFooter';
+import DeleteAccount from './pages/DeleteAccount';
 
 export default function App() {
   return (
@@ -238,6 +309,7 @@ export default function App() {
             <Route path="/terms-conditions" element={<TermsConditions />} />
             <Route path="/refund-policy" element={<RefundPolicy />} />
             <Route path="/shipping-policy" element={<ShippingPolicy />} />
+            <Route path="/delete-account" element={<DeleteAccount />} />
           </Routes>
         </main>
 
