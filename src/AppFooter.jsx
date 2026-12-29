@@ -839,7 +839,7 @@ import { Link } from 'react-router-dom';
 import syvoraLogo from './assets/syvora_logo.png';
 
 const SOCIAL_LINKS = {
-  instagram: 'https://www.instagram.com/_syvora_h/',
+  instagram: 'https://www.instagram.com/_syvora_/',
   youtube: 'https://www.youtube.com/@syvora-x1g',
   linkedin: 'https://www.linkedin.com/company/syvora-in/',
 };
